@@ -18,7 +18,7 @@ I'm currently expanding my expertise in **Machine Learning**, **AI Engineering**
 * 🔧 Passionate about automation and scalable systems
 * 🌍 Interested in Open Source collaboration
 * 🎯 Goal: Build impactful AI products and work remotely
-* 📚 Lifelong learner
+* 📚 Lifelong learner, Enjoy coding
 
 ---
 
